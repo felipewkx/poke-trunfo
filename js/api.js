@@ -15,7 +15,7 @@ async function fetchTypeSuperEffectiveTargets(typeName) {
     if (typeMatchupCache.has(key)) return typeMatchupCache.get(key);
 
     const request = (async () => {
-        const res = await fetch(`https://pokeapi.co/api/v2/type/${key}/`);
+        const res = await fetch(`${window.POKEAPI_BASE_URL}/type/${key}/`);
         if (!res.ok) throw new Error(`Type fetch failed: ${key}`);
 
         const typeData = await res.json();
@@ -44,7 +44,7 @@ async function fetchPokemon(id) {
     if (pokemonCache.has(key)) return pokemonCache.get(key);
 
     const request = (async () => {
-        const response = await fetch(`https://pokeapi.co/api/v2/pokemon/${key}`);
+        const response = await fetch(`${window.POKEAPI_BASE_URL}/pokemon/${key}`);
         if (!response.ok) throw new Error(`Pokémon ${key} fetch failed`);
 
         const data = await response.json();

@@ -15,7 +15,7 @@ let searchPokemon = 1;
 let activeRequestId = 0;
 
 const fetchPokemon = async (pokemon) => {
-  const APIResponse = await fetch(`https://pokeapi.co/api/v2/pokemon/${pokemon}`);
+  const APIResponse = await fetch(`${window.POKEAPI_BASE_URL}/pokemon/${pokemon}`);
 
   if (APIResponse.status === 200) {
     const data = await APIResponse.json();
