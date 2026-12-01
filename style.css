@@ -465,7 +465,7 @@ header {
   font-family: "Press Start 2P", cursive, sans-serif;
   font-size: 2.2rem;
   font-weight: 900;
-  font-style: italic;
+  font-style: normal;
   color: var(--pk-yellow);
   background: linear-gradient(180deg, #fff099 0%, #ffcb05 50%, #e6b800 100%);
   -webkit-background-clip: text;
